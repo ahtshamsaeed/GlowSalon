@@ -1,0 +1,8 @@
+{
+  "name": "glowsalon-premium-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive GlowSalon website demo with appointment lead storage and salon concierge chat",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

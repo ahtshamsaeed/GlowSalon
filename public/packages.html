@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10100f"><meta name="description" content="GlowSalon — considered beauty, effortless booking. Discover luxury hair, skin and nail services and book your visit."><title>Packages — GlowSalon</title><link rel="icon" href="images/logo-icon.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#10100f;--panel:#181816;--panel2:#20201d;--gold:#d8b778;--gold2:#f2dfb0;--cream:#f5f0e6;--muted:#aaa79e;--line:rgba(216,183,120,.2);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--radius:22px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--sans);line-height:1.55}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.announcement{background:#d8b778;color:#191713;text-align:center;padding:8px 14px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08);position:relative;z-index:30;background:rgba(16,16,15,.94);backdrop-filter:blur(14px)}.nav-inner{display:flex;align-items:center;justify-content:space-between;width:100%;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-size:24px;letter-spacing:-.04em;white-space:nowrap}.brand-mark{width:35px;height:35px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:17px}.brand span em{font-style:normal;color:var(--gold)}.nav-links{display:flex;align-items:center;gap:28px;color:#d2cec4;font-size:13px}.nav-links a:hover{color:var(--gold2)}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:13px 19px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#191713;font-size:12px;font-weight:700;letter-spacing:.02em;transition:.2s;white-space:nowrap}.btn:hover{background:var(--gold2);transform:translateY(-1px)}.btn-outline{background:transparent;color:var(--cream);border-color:rgba(216,183,120,.55)}.btn-outline:hover{color:#171510;background:var(--gold2)}.menu-toggle{display:none;background:transparent;border:1px solid var(--line);color:var(--cream);width:43px;height:43px;border-radius:50%;font-size:21px}.hero{padding:45px 0 70px}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;min-height:510px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:10px;letter-spacing:.19em;font-weight:700;text-transform:uppercase}.eyebrow:before{content:'';width:25px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.1vw,70px);line-height:1.05;letter-spacing:-.045em;margin:22px 0}.gold-italic{color:var(--gold);font-style:italic}.hero-copy>p{max-width:460px;color:#b9b5ab;font-size:15px;line-height:1.9}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.proof{display:flex;align-items:center;gap:15px;margin-top:35px;color:#c4bfb4;font-size:11px}.avatars{display:flex;padding-left:5px}.avatars span{width:28px;height:28px;margin-left:-5px;border:2px solid var(--bg);border-radius:50%;background:linear-gradient(135deg,#c9a985,#56463d);display:grid;place-items:center;font-size:9px}.stars{color:var(--gold);letter-spacing:2px;font-size:12px}.hero-visual{position:relative;min-width:0}.photo-frame{height:490px;position:relative;border-radius:190px 190px 24px 24px;overflow:hidden;border:1px solid rgba(216,183,120,.34);background:#2b241d}.photo-frame:after{content:'';position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(9,9,8,.78))}.photo-frame img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}.photo-label{position:absolute;z-index:2;bottom:26px;left:26px;right:26px;display:flex;justify-content:space-between;align-items:end;gap:12px}.photo-label strong{font-family:var(--serif);font-size:23px;font-weight:400}.photo-label small{display:block;color:#e0d6c4;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.floating-note{position:absolute;z-index:4;left:-30px;top:85px;background:#f1e9da;color:#27231d;border-radius:15px;padding:14px 17px;box-shadow:0 14px 35px #0005;font-size:11px}.floating-note strong{display:block;font-size:13px;margin-bottom:3px}.floating-note span{color:#6e665a}.round-stamp{position:absolute;right:-18px;bottom:80px;z-index:4;width:93px;height:93px;border-radius:50%;background:var(--gold);color:#171510;display:grid;place-items:center;text-align:center;font-size:10px;font-weight:700;letter-spacing:.1em;transform:rotate(9deg);border:5px solid var(--bg)}.trustbar{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.trust-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.trust-inner span{font-size:10px;color:#aaa59a;letter-spacing:.15em;text-transform:uppercase}.trust-inner strong{font-family:var(--serif);font-size:17px;color:#d4c9b5;font-weight:400}.section{padding:90px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.section-head h2,.about-copy h2,.booking-copy h2{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;font-size:clamp(34px,4vw,48px);line-height:1.12;margin:14px 0 0}.section-head p{color:var(--muted);max-width:370px;font-size:13px;margin:0}.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service-card{background:var(--panel);border:1px solid rgba(255,255,255,.075);border-radius:18px;overflow:hidden;transition:.25s}.service-card:hover{transform:translateY(-5px);border-color:var(--line)}.service-card img{width:100%;height:185px;object-fit:cover;display:block;filter:saturate(.8)}.service-content{padding:20px}.service-content h3{font-family:var(--serif);font-size:20px;font-weight:400;margin:0 0 8px}.service-content p{font-size:12px;color:var(--muted);min-height:38px;margin-bottom:17px}.service-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.08);padding-top:14px;font-size:12px}.price{color:var(--gold);font-weight:700}.text-link{color:var(--gold);font-size:11px}.about{background:#171715}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-image{height:440px;border-radius:20px;overflow:hidden;position:relative}.about-image img{width:100%;height:100%;object-fit:cover}.about-copy p{color:var(--muted);font-size:14px;line-height:1.9;margin:22px 0}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}.feature{display:flex;gap:11px;font-size:12px;align-items:center}.check{width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#2b281f;color:var(--gold);flex-shrink:0}.booking-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}.booking-copy p{color:var(--muted);font-size:14px;line-height:1.9;margin-top:20px}.contact-line{display:flex;align-items:center;gap:12px;margin-top:20px;color:#ded6c6;font-size:13px}.contact-icon{height:37px;width:37px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold)}.form-card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px}.form-card h3{font-family:var(--serif);font-size:25px;font-weight:400;margin-bottom:5px}.form-card>p{font-size:12px;color:var(--muted);margin-bottom:23px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:#d4cfc4}.field input,.field select,.field textarea{width:100%;background:#111110;border:1px solid #38362f;color:var(--cream);border-radius:10px;padding:12px 13px;outline:none;font-size:12px;min-width:0}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.field select option{background:#171715}.form-card .btn{width:100%;margin-top:18px}.form-note{font-size:10px;color:#89857b;text-align:center;margin:12px 0 0}.pricing{background:#171715}.pricing-card{max-width:780px;margin:0 auto;border:1px solid var(--line);border-radius:24px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:35px;background:radial-gradient(ellipse at top right,#3a3020 0%,#191917 55%)}.pricing-card h3{font-family:var(--serif);font-size:30px;font-weight:400;margin:12px 0}.pricing-card p{color:var(--muted);font-size:13px}.price-big{font-family:var(--serif);font-size:52px;color:var(--gold2);letter-spacing:-.04em}.price-big small{font-family:var(--sans);font-size:12px;color:var(--muted);letter-spacing:0}.included{list-style:none;padding:0;margin:0;display:grid;gap:14px}.included li{font-size:12px;color:#ded8cc;display:flex;gap:10px}.included li:before{content:'✓';color:var(--gold)}.cta-strip{padding:45px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px;border:1px solid var(--line);border-radius:20px;padding:30px;background:linear-gradient(100deg,#211f19,#141412)}.cta-inner h2{font-family:var(--serif);font-weight:400;font-size:27px;margin:0}.cta-inner p{color:var(--muted);font-size:12px;margin:7px 0 0}.footer{padding:28px 0;border-top:1px solid rgba(255,255,255,.08)}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;color:#8e8a80;font-size:11px}.footer-links{display:flex;gap:18px}.footer-links a:hover{color:var(--gold)}.chat-launch{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:11px;border:1px solid #f0d9a0;background:var(--gold);color:#191713;border-radius:999px;padding:10px 17px 10px 10px;box-shadow:0 12px 40px #0008;font-size:12px;font-weight:700}.chat-avatar{width:36px;height:36px;background:#25231d;border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:17px}.chat-window{position:fixed;z-index:70;right:22px;bottom:83px;width:min(360px,calc(100vw - 28px));height:480px;max-height:calc(100dvh - 110px);background:#f7f3eb;color:#29251e;border-radius:22px;box-shadow:0 20px 80px #0009;overflow:hidden;display:none;flex-direction:column;border:1px solid #d8c69f}.chat-window.open{display:flex;animation:rise .22s ease-out}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}.chat-head{background:#211f1a;color:#f6f0e5;padding:17px;display:flex;align-items:center;gap:11px}.chat-head .chat-avatar{background:var(--gold);color:#1b1915}.chat-head strong{display:block;font-size:13px}.chat-head small{display:block;color:#d0c5ad;font-size:10px}.chat-close{margin-left:auto;background:transparent;border:0;color:#eee;font-size:22px}.chat-messages{padding:16px;flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px}.bubble{white-space:pre-line;max-width:88%;padding:11px 13px;border-radius:14px;font-size:12px;line-height:1.55}.bubble.bot{background:white;align-self:flex-start;border:1px solid #e9e2d5;border-bottom-left-radius:4px}.bubble.user{background:#29261f;color:#fff5df;align-self:flex-end;border-bottom-right-radius:4px}.quick-actions{display:flex;gap:7px;flex-wrap:wrap;padding:0 14px 10px}.quick-actions button{background:transparent;border:1px solid #bda66e;border-radius:999px;padding:7px 10px;font-size:10px;color:#4b402a}.chat-input-row{display:flex;gap:7px;padding:12px;border-top:1px solid #e6ddcc}.chat-input-row input{flex:1;min-width:0;border:1px solid #e1d7c4;background:white;border-radius:999px;padding:10px 12px;font-size:12px;outline:none}.chat-input-row button{width:39px;height:39px;border:0;border-radius:50%;background:#c8a65d;color:#191713;font-weight:700}.toast{position:fixed;z-index:100;left:50%;bottom:25px;transform:translateX(-50%);background:#f5eddd;color:#1a1813;padding:13px 18px;border-radius:12px;box-shadow:0 12px 40px #0008;font-size:12px;display:none;max-width:calc(100% - 30px)}.toast.show{display:block}.mobile-book{display:none}
+@media(max-width:900px){.nav-links{gap:16px}.hero-grid{gap:28px;min-height:440px}.photo-frame{height:430px}.floating-note{left:-15px}.services-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:38px}.booking-grid{gap:30px}.section{padding:72px 0}}
+@media(max-width:680px){.wrap{width:min(100% - 32px,500px)}.announcement{font-size:9px;letter-spacing:.1em}.nav{height:68px}.brand{font-size:22px}.menu-toggle{display:block}.nav-inner>.btn{display:none}.nav-links{display:none;position:absolute;top:67px;left:0;right:0;background:#171715;border:1px solid var(--line);border-radius:0 0 17px 17px;padding:18px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 18px 25px #0006}.nav-links.open{display:flex}.nav-links a{padding:13px 5px;border-bottom:1px solid rgba(255,255,255,.07)}.nav-links a:last-child{border-bottom:0}.hero{padding:30px 0 45px}.hero-grid{grid-template-columns:1fr;gap:31px;min-height:0}.hero-copy{text-align:left}.hero h1{font-size:clamp(43px,12vw,59px);margin:17px 0}.hero-copy>p{font-size:13px}.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.hero-actions .btn{padding:13px 10px;font-size:11px}.proof{margin-top:24px}.hero-visual{width:calc(100% - 14px);margin:0 auto}.photo-frame{height:390px;border-radius:160px 160px 20px 20px}.floating-note{top:55px;left:-11px;padding:11px 12px}.round-stamp{right:-11px;bottom:65px;width:78px;height:78px;font-size:8px}.photo-label strong{font-size:21px}.trust-inner{justify-content:center;gap:13px 22px}.trust-inner span{width:100%;text-align:center}.trust-inner strong{font-size:15px}.section{padding:59px 0}.section-head{display:block;margin-bottom:25px}.section-head p{margin-top:15px}.section-head h2,.about-copy h2,.booking-copy h2{font-size:37px}.services-grid{grid-template-columns:1fr 1fr;gap:10px}.service-card{border-radius:14px}.service-card img{height:135px}.service-content{padding:13px}.service-content h3{font-size:18px}.service-content p{font-size:11px;min-height:52px}.service-bottom{font-size:10px}.about-grid,.booking-grid{grid-template-columns:1fr;gap:29px}.about-image{height:310px}.feature-list{gap:13px}.feature{font-size:11px}.form-card{padding:20px}.form-grid{grid-template-columns:1fr;gap:13px}.field.full{grid-column:auto}.pricing-card{grid-template-columns:1fr;padding:25px;gap:20px}.price-big{font-size:48px}.cta-inner{align-items:flex-start;flex-direction:column;padding:23px}.cta-inner h2{font-size:24px}.footer-inner{flex-direction:column;text-align:center}.footer-links{justify-content:center;flex-wrap:wrap}.chat-launch{right:13px;bottom:13px;padding:8px 13px 8px 8px}.chat-window{right:10px;bottom:72px;width:calc(100vw - 20px);height:min(500px,calc(100dvh - 90px))}.mobile-book{display:inline-flex}}
+@media(max-width:360px){.hero h1{font-size:40px}.services-grid{grid-template-columns:1fr}.service-card img{height:180px}.hero-actions{grid-template-columns:1fr}.proof{gap:8px}}
+
+/* Premium assistant showcase: kept in its own section, never layered over the hero photo. */
+.assistant-showcase{padding:78px 0;background:radial-gradient(ellipse at 78% 40%,rgba(216,183,120,.09),transparent 44%),#141412;border-top:1px solid rgba(216,183,120,.12);border-bottom:1px solid rgba(216,183,120,.12)}
+.assistant-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:76px;align-items:center}
+.assistant-copy h2{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;font-size:clamp(36px,4.3vw,54px);line-height:1.12;margin:17px 0}
+.assistant-copy p{max-width:430px;color:var(--muted);font-size:14px;line-height:1.9}
+.assistant-benefits{display:grid;gap:12px;margin:25px 0 28px;color:#ded8cc;font-size:12px}.assistant-benefits b{color:var(--gold);margin-right:9px}
+.assistant-preview{max-width:510px;width:100%;justify-self:center;background:#f7f3eb;color:#2b261e;border-radius:24px;overflow:hidden;border:1px solid rgba(216,183,120,.55);box-shadow:0 30px 90px rgba(0,0,0,.34);transform:rotate(.4deg)}
+.preview-head{display:flex;align-items:center;gap:12px;padding:19px 22px;background:#211f1a;color:#fff8eb;border-bottom:1px solid rgba(216,183,120,.24)}
+.olivia-avatar{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f4dfad,#b78d43);color:#2a2112;font-family:var(--serif);font-size:22px;border:2px solid #fff1d0}.olivia-avatar span{position:absolute;width:11px;height:11px;border-radius:50%;background:#55bf7b;border:2px solid #211f1a;right:-1px;bottom:0}
+.preview-person strong{display:block;font-size:14px}.preview-person small{display:block;color:#c7bda8;font-size:10px;margin-top:3px}.preview-person i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#55bf7b;margin-right:5px}.preview-sparkle{margin-left:auto;color:var(--gold);font-size:23px}
+.preview-body{padding:22px 20px 15px;display:flex;flex-direction:column;gap:16px}.preview-date{text-align:center;color:#8b806d;font-size:9px;letter-spacing:.16em}.preview-message{display:flex;gap:9px;align-items:flex-start}.mini-avatar{flex:0 0 27px;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#d9c18e;color:#3a2b12;font-family:var(--serif);font-size:14px}.preview-message p{margin:0;max-width:310px;background:#fff;border:1px solid #ece4d5;border-radius:4px 15px 15px 15px;padding:12px 14px;font-size:12px;line-height:1.65;color:#383126}.preview-reply{align-self:flex-end;max-width:78%;background:#2d2921;color:#fff5df;padding:12px 15px;border-radius:15px 4px 15px 15px;font-size:12px;line-height:1.6}.preview-choices{display:flex;flex-wrap:wrap;gap:7px;padding-left:36px}.preview-choices span{border:1px solid #cbb681;border-radius:999px;padding:7px 10px;font-size:10px;color:#5d4a25;background:#fffaf0}.preview-foot{display:flex;align-items:center;justify-content:space-between;margin:0 17px 17px;padding:10px 12px 10px 15px;border:1px solid #e2d7c3;background:#fff;border-radius:999px;color:#9a9182;font-size:11px}.preview-foot span:last-child{display:grid;place-items:center;width:29px;height:29px;background:var(--gold);border-radius:50%;color:#211b10;font-size:13px}.preview-caption{background:#eee6d6;color:#7a6a4e;text-align:center;padding:10px 12px;font-size:10px;letter-spacing:.02em}
+.chat-window{z-index:100;right:22px;bottom:86px;width:min(370px,calc(100vw - 28px));height:490px;background:#f8f4eb;border-color:rgba(216,183,120,.65)}.chat-head{padding:16px 18px;background:#211f1a}.chat-head .chat-avatar{width:42px;height:42px;border:2px solid #f4dfad}.chat-messages{background:#f8f4eb}.bubble.bot{background:#fffdf8;border-color:#e8deca}.bubble.user{background:#302b21;color:#fff5df}.quick-actions button{background:#fffaf0;border-color:#cbb681;transition:background .2s}.quick-actions button:hover{background:#eee0bb}.chat-input-row{background:#f8f4eb}.chat-input-row button{background:#d8b778;transition:transform .2s}.chat-input-row button:hover{transform:scale(1.04)}
+@media(max-width:760px){.assistant-showcase{padding:58px 0}.assistant-grid{grid-template-columns:1fr;gap:30px}.assistant-copy h2{font-size:39px}.assistant-preview{transform:none}.preview-body{padding:18px 14px 13px}.preview-message p{font-size:11px}.chat-window{right:10px;bottom:74px;width:calc(100vw - 20px);height:min(490px,calc(100dvh - 90px))}}
+
+
+.premium-hero{padding:64px 0 54px;background:radial-gradient(ellipse at top right,#3a3020 0%,#10100f 58%)}
+.premium-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.premium-hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5vw,66px);line-height:1.06;letter-spacing:-.04em;margin:20px 0}
+.premium-hero p{color:#b9b5ab;font-size:15px;line-height:1.9;max-width:520px}
+.premium-img{height:460px;border-radius:190px 190px 24px 24px;overflow:hidden;border:1px solid rgba(216,183,120,.4);position:relative}
+.premium-img img{width:100%;height:100%;object-fit:cover;display:block}
+.premium-img:after{content:'';position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(9,9,8,.75))}
+.premium-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;max-width:560px}
+.premium-stats div{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(24,24,22,.75)}
+.premium-stats strong{display:block;font-family:var(--serif);font-size:26px;color:var(--gold2);font-weight:400}
+.premium-stats span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.journey-grid,.values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.journey-card,.value-card{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:26px 22px;transition:.25s}
+.journey-card:hover,.value-card:hover{transform:translateY(-5px);border-color:var(--line)}
+.journey-num{font-family:var(--serif);font-size:38px;color:var(--gold);line-height:1}
+.journey-card h3,.value-card h3{font-family:var(--serif);font-weight:400;font-size:21px;margin:16px 0 9px}
+.journey-card p,.value-card p{color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+.quote-band{border:1px solid var(--line);border-radius:26px;padding:52px 34px;text-align:center;background:radial-gradient(ellipse at center,#2b2417 0%,#141412 70%)}
+.quote-band h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,46px);line-height:1.2;margin:0 auto 14px;max-width:760px}
+.quote-band p{color:var(--muted);font-size:14px;margin:0 0 26px}
+.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.package-card{background:var(--panel);border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:34px 28px;display:flex;flex-direction:column;transition:.25s}
+.package-card:hover{transform:translateY(-6px);border-color:var(--line)}
+.package-card.featured{background:linear-gradient(160deg,#d8b778,#b78d43);color:#211a0e;border-color:#f2dfb0;box-shadow:0 24px 60px #0009}
+.package-tag{align-self:flex-start;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);color:var(--gold);border-radius:999px;padding:6px 11px}
+.featured .package-tag{border-color:rgba(33,26,14,.4);color:#211a0e}
+.package-card h3{font-family:var(--serif);font-weight:400;font-size:30px;margin:20px 0 8px}
+.package-card>p{color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+.featured>p{color:#4a3a1c}
+.package-price{font-family:var(--serif);font-size:52px;letter-spacing:-.04em;margin:24px 0 4px;color:var(--gold2)}
+.featured .package-price{color:#211a0e}
+.package-price small{font-family:var(--sans);font-size:12px;color:var(--muted);letter-spacing:0}
+.featured .package-price small{color:#4a3a1c}
+.package-list{list-style:none;padding:22px 0;margin:22px 0 28px;border-top:1px solid rgba(216,183,120,.22);display:grid;gap:13px;flex:1}
+.package-list li{font-size:13px;display:flex;gap:10px}
+.package-list li:before{content:'✦';color:var(--gold)}
+.featured .package-list{border-top-color:rgba(33,26,14,.25)}
+.featured .package-list li:before{color:#211a0e}
+.featured .btn{background:#211a0e;color:#f2dfb0;border-color:#211a0e}
+.faq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.journey-grid,.values-grid{grid-template-columns:1fr 1fr}.package-grid,.faq-grid{grid-template-columns:1fr}.premium-grid{grid-template-columns:1fr}.premium-img{height:380px}}
+@media(max-width:560px){.journey-grid,.values-grid{grid-template-columns:1fr}.premium-stats{grid-template-columns:1fr 1fr 1fr;gap:8px}.premium-stats div{padding:12px}.premium-stats strong{font-size:20px}.premium-hero{padding:40px 0}.quote-band{padding:38px 22px}}
+
+.chat-overlay{position:fixed;inset:0;background:rgba(8,8,7,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:65;opacity:0;pointer-events:none;transition:opacity .25s}
+body.chat-open .chat-overlay{opacity:1;pointer-events:auto}
+body.chat-open{overflow:hidden}
+body.chat-open .chat-launch{display:none}
+@media(max-width:680px){.chat-window{right:0;left:0;bottom:0;width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:0}}
+
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.detail-img{height:440px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.detail-img img{width:100%;height:100%;object-fit:cover;display:block}
+.detail-copy h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4vw,46px);line-height:1.12;margin:14px 0 18px}
+.detail-copy p{color:var(--muted);font-size:14px;line-height:1.95;margin:0 0 16px}
+.check-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.check-list li{display:flex;gap:12px;font-size:13px;color:#ded8cc;line-height:1.7}
+.check-list li:before{content:'✦';color:var(--gold);flex-shrink:0}
+.timeline{display:grid;gap:0;max-width:820px;margin:0 auto}
+.timeline-item{display:grid;grid-template-columns:90px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid rgba(216,183,120,.16)}
+.timeline-item:last-child{border-bottom:0}
+.timeline-time{font-family:var(--serif);color:var(--gold);font-size:18px}
+.timeline-item h3{font-family:var(--serif);font-weight:400;font-size:22px;margin:0 0 8px}
+.timeline-item p{color:var(--muted);font-size:13px;line-height:1.85;margin:0}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.testi-card{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px 24px}
+.testi-card .stars{font-size:14px}
+.testi-card p{color:#d8d2c4;font-size:13px;line-height:1.9;margin:16px 0 20px}
+.testi-card strong{display:block;font-family:var(--serif);font-weight:400;font-size:17px}
+.testi-card span{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.compare-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+.compare{width:100%;border-collapse:collapse;min-width:640px;font-size:13px}
+.compare th,.compare td{padding:17px 20px;text-align:left;border-bottom:1px solid rgba(255,255,255,.07)}
+.compare th{font-family:var(--serif);font-weight:400;font-size:18px;color:var(--gold2)}
+.compare td{color:#d8d2c4}.compare td:first-child{color:var(--muted)}
+.addon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.addon-card{border:1px solid var(--line);border-radius:18px;padding:24px 20px;background:rgba(24,24,22,.7)}
+.addon-card h3{font-family:var(--serif);font-weight:400;font-size:19px;margin:0 0 8px}
+.addon-card p{color:var(--muted);font-size:12px;line-height:1.75;margin:0 0 16px}
+.addon-card strong{color:var(--gold2);font-family:var(--serif);font-size:22px;font-weight:400}
+@media(max-width:900px){.detail-grid{grid-template-columns:1fr}.testi-grid{grid-template-columns:1fr}.addon-grid{grid-template-columns:1fr 1fr}.detail-img{height:340px}}
+@media(max-width:560px){.addon-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:64px 1fr;gap:16px}}
+.brand-mark{overflow:hidden;padding:0}.brand-mark img{width:100%;height:100%;object-fit:cover;display:block}
+/* auto chat theme + icon-free navigation */
+.menu-toggle{display:none!important}
+@media(max-width:900px){
+.nav{height:auto}
+.nav-inner{flex-wrap:wrap;padding-top:12px;padding-bottom:6px;row-gap:4px}
+.nav .btn{padding:10px 14px;font-size:12px}
+.nav-links{display:flex!important;position:static;order:3;width:100%;flex-direction:row;align-items:center;gap:20px;padding:10px 2px 12px;background:transparent;border:0;border-radius:0;box-shadow:none;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{padding:4px 0;font-size:13px}
+}
+@media(prefers-color-scheme:dark){
+.chat-window{background:#0d0c0a;color:#f3ead8;border-color:rgba(216,183,120,.45)}
+.chat-head{background:#171410;border-bottom:1px solid rgba(216,183,120,.35)}
+.chat-messages{background:#0d0c0a}
+.bubble.bot{background:#1d1a15;color:#f3ead8;border-color:rgba(216,183,120,.3)}
+.bubble.user{background:linear-gradient(135deg,#ecd29a,#c49a4a);color:#171207}
+.quick-actions button{background:transparent;border-color:rgba(216,183,120,.6);color:#ecd29a}
+.chat-input-row{background:#171410;border-top:1px solid rgba(216,183,120,.3)}
+#chatInput{background:#1d1a15;color:#f3ead8;border-color:rgba(216,183,120,.35)}
+#chatInput::placeholder{color:#9a917e}
+}
+@media(prefers-color-scheme:light){
+.chat-window{background:#f7f1e5;color:#2b2418}
+.chat-head{background:#fffaf0;color:#2b2418;border-bottom:1px solid #e5d5b5}
+.chat-messages{background:#f7f1e5}
+.bubble.bot{background:#fffdf7;color:#2b2418;border-color:#e8dcc4}
+.bubble.user{background:#2b2418;color:#fff3d6}
+.quick-actions button{background:#fffaf0;border-color:#c9a45c;color:#7a5a1e}
+.chat-input-row{background:#fffaf0}
+#chatInput{background:#fff;color:#2b2418}
+}
+
+/* bottom text navigation, no icons */
+.bottom-nav{display:none}
+@media(max-width:900px){
+.bottom-nav{display:none!important;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(16,16,15,.97);border-top:1px solid rgba(216,183,120,.35);padding:10px 6px calc(10px + env(safe-area-inset-bottom));justify-content:space-around}
+.bottom-nav a{color:#d8d2c4;font-size:12px;text-decoration:none;padding:4px 6px}
+.bottom-nav a.active{color:#ecd29a}
+body{padding-bottom:0}
+.chat-launch{bottom:22px!important}
+}
+
+/* full premium footer */
+.footer{border-top:1px solid rgba(216,183,120,.35);background:#121110;padding:64px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:42px;padding-bottom:46px}
+.footer-brand p{color:var(--muted);font-size:13px;line-height:1.9;margin:18px 0 0;max-width:300px}
+.footer h4{font-family:var(--serif);font-weight:400;font-size:19px;margin:0 0 18px;color:var(--gold2)}
+.footer-col a{display:block;color:#d8d2c4;font-size:13px;text-decoration:none;padding:6px 0}
+.footer-col a:hover{color:#ecd29a}
+.footer-contact p{color:#d8d2c4;font-size:13px;line-height:1.9;margin:0 0 12px}
+.footer-contact strong{color:#ecd29a;font-weight:600}
+.footer-social{display:flex;gap:18px;margin-top:20px}
+.footer-social a{color:#ecd29a;font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}.footer{padding-top:48px}}
+
+/* hamburger header menu restored */
+.menu-toggle{display:none}
+@media(max-width:900px){
+.menu-toggle{display:grid!important;place-items:center;width:44px;height:44px;border:1px solid rgba(216,183,120,.5);border-radius:12px;background:transparent;color:#ecd29a;font-size:20px;cursor:pointer}
+.nav-inner{flex-wrap:nowrap;padding-top:0;padding-bottom:0}
+.nav{height:68px}
+.nav-links{display:none!important;position:absolute;top:67px;left:12px;right:12px;width:auto;flex-direction:column;align-items:stretch;gap:0;padding:10px 18px;background:#171715;border:1px solid rgba(216,183,120,.4);border-radius:16px;box-shadow:0 18px 40px #000a;white-space:normal;overflow:visible}
+.nav-links.open{display:flex!important}
+.nav-links a{padding:13px 2px;font-size:15px;border-bottom:1px solid rgba(255,255,255,.07)}
+.nav-links a:last-child{border-bottom:0}
+}
+
+/* compact footer */
+.footer{padding:44px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:36px;padding-bottom:32px}
+.footer-links-row{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:6px}
+.footer-links-row a{color:#d8d2c4;font-size:13px;text-decoration:none}
+.footer-links-row a:hover{color:#ecd29a}
+.footer-info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:700px){.footer-grid{grid-template-columns:1fr}.footer-info{grid-template-columns:1fr 1fr}}
+
+/* website auto light theme */
+@media(prefers-color-scheme:light){
+:root{--bg:#faf6ec;--panel:#fffdf7;--panel2:#f3ead8;--cream:#2b2418;--muted:#6f675a;--line:rgba(160,120,50,.28)}
+body{background:var(--bg);color:var(--cream)}
+.nav{background:rgba(250,246,236,.96);border-bottom-color:rgba(160,120,50,.25)}
+.nav-links{color:#4b402a}
+.nav-links a{color:#4b402a}
+@media(max-width:900px){.nav-links{background:#fffaf0;border-color:rgba(160,120,50,.35)}.nav-links a{border-bottom-color:rgba(0,0,0,.08)}}
+.footer{background:#f3ead8;border-top-color:rgba(160,120,50,.35)}
+.footer-links-row a,.footer-contact p,.footer-brand p{color:#5a5040}
+.footer-bottom{border-top-color:rgba(0,0,0,.1)}
+h1,h2,h3{color:#2b2418}
+.service-card,.package-card,.value-card,.faq-card,.testi-card,.addon-card,.compare-wrap{background:#fffdf7!important;border-color:rgba(160,120,50,.3)!important;color:#2b2418}
+.compare td{color:#4b402a}.compare td:first-child{color:#6f675a}
+input,select,textarea{background:#fff!important;color:#2b2418!important;border-color:rgba(160,120,50,.4)!important}
+.quote-band{background:#f3ead8!important;color:#2b2418}
+}
+.footer{padding-bottom:86px}
+
+/* hero side image */
+.hero-with-img{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero-side-img{height:460px;border-radius:180px 180px 24px 24px;overflow:hidden;border:1px solid rgba(216,183,120,.5);box-shadow:0 30px 80px #0008}
+.hero-side-img img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.hero-with-img{grid-template-columns:1fr}.hero-side-img{height:380px}}
+
+/* light theme contrast fix */
+@media(prefers-color-scheme:light){
+:root{--gold:#a97c2f;--gold2:#8a6420;--muted:#5f5545}
+.premium-hero{background:radial-gradient(ellipse at top right,#f0dfba 0%,#faf6ec 58%)!important}
+.about,section.about{background:#f6efe0!important}
+.section{background:transparent}
+h1,h2,h3,h4{color:#2b2418!important}
+.gold-italic{color:#a97c2f!important}
+p,li,span{color:inherit}
+.footer h4{color:#8a6420!important}
+.footer-contact a{color:#4b402a!important}
+.footer-contact p,.footer-brand p,.footer-links-row a{color:#4b402a!important}
+.stat,.stat-card,.premium-stat{background:#fffdf7!important;border-color:rgba(160,120,50,.35)!important;color:#2b2418!important}
+.timeline-item p,.detail-copy p,.testi-card p{color:#5f5545!important}
+.timeline-item h3{color:#2b2418!important}
+.check-list li{color:#4b402a!important}
+.btn-outline,.btn-ghost{color:#2b2418!important;border-color:rgba(160,120,50,.6)!important}
+.eyebrow{color:#8a6420!important}
+.nav-links a.active{color:#8a6420!important}
+label{color:#4b402a!important}
+.contact-line,.contact-item{color:#4b402a!important}
+a[href^="mailto"],a[href^="tel"]{color:#4b402a!important}
+.quote-band h2,.quote-band p{color:#2b2418!important}
+}
+
+/* sexy professional footer */
+.footer{position:relative;background:radial-gradient(ellipse at top left,#2a2113 0%,#121110 55%);border-top:1px solid rgba(216,183,120,.55);padding:56px 0 92px;overflow:hidden}
+.footer:before{content:"GLOW";position:absolute;right:-10px;top:6px;font-family:var(--serif);font-size:120px;letter-spacing:.1em;color:rgba(216,183,120,.07);pointer-events:none}
+.footer-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-bottom:34px;margin-bottom:36px;border-bottom:1px solid rgba(216,183,120,.25)}
+.footer-cta h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,42px);margin:0}
+.footer-cta h3 em{color:var(--gold);font-style:italic}
+.footer-cta p{color:var(--muted);margin:8px 0 0;font-size:14px}
+.footer-book{background:linear-gradient(135deg,#ecd29a,#c9a45c);color:#191713!important;font-weight:700;padding:15px 28px;border-radius:99px;text-decoration:none;box-shadow:0 14px 34px rgba(216,183,120,.35)}
+.footer-social a{border:1px solid rgba(216,183,120,.45);padding:8px 16px;border-radius:99px}
+.footer-links-row a:hover{color:#ecd29a}
+@media(prefers-color-scheme:light){.footer{background:radial-gradient(ellipse at top left,#f0dfba 0%,#f6efe0 55%)}.footer:before{color:rgba(160,120,50,.1)}.footer-cta{border-bottom-color:rgba(160,120,50,.3)}}
+
+/* appointments + footer polish */
+.footer:before{display:none!important}
+.footer-cta h3{font-size:clamp(26px,3.4vw,38px)}
+.appt-hero-img{height:560px}
+.appt-hero-img img{object-position:center 20%}
+/*logo-cut-fix*/.nav-inner{padding-left:14px}.brand{margin-left:2px}.footer .brand,.footer-brand{padding-left:2px}@media(max-width:680px){.nav-inner{padding-left:10px}}
+/*footer-pad-fix*/footer .wrap,footer .container,.footer-inner{padding-left:22px!important;padding-right:22px!important;box-sizing:border-box}footer p,footer a{overflow-wrap:break-word}
+/*footer-straight*/.footer-grid,footer .grid{align-items:start!important}.footer-links{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.footer-col>*:first-child{margin-top:0!important}
+/*empty-bottom-fix*/footer{padding-bottom:36px!important}.booking-grid figure,.booking-grid .arch{height:auto!important;min-height:0!important}.booking-grid img{display:block}
+/*footer-vertical*/.footer-links{flex-direction:column!important;align-items:flex-start!important;gap:8px!important}
+/*footer-links-row-vertical*/.footer-links-row{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:8px!important}
+</style></head><body>
+
+<header class="nav"><div class="wrap nav-inner"><a href="index.html" class="brand" aria-label="GlowSalon home"><span class="brand-mark"><img src="images/logo-icon.jpg" alt="GlowSalon logo"></span><span>glow<em>salon</em></span></a><nav class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">Our approach</a><a href="appointments.html">Appointments</a><a href="packages.html" style="color:var(--gold2);font-weight:700">Packages</a></nav><a class="btn" href="appointments.html">Book an appointment <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button></div></header>
+<main>
+<section class="premium-hero"><div class="wrap hero-with-img"><div>
+<span class="eyebrow">Packages</span><h1>Care that feels <span class="gold-italic">worth it.</span></h1>
+<p>Curated packages for your biggest days and your everyday glow. Clear pricing, premium treatments, and a team that follows up to confirm every detail.</p>
+<div class="premium-stats"><div><strong>3</strong><span>Curated packages</span></div><div><strong>£30</strong><span>First visit from</span></div><div><strong>12</strong><span>Treatments to combine</span></div></div>
+</div><div class="hero-side-img"><img src="images/packages-model.jpg" alt="GlowSalon glamorous model"></div></div></section>
+<section class="section" style="padding-top:20px"><div class="wrap">
+<div class="package-grid">
+<article class="package-card"><span class="package-tag">Signature day</span><h3>Glow Day</h3><p>A complete refresh in one visit — perfect before an event, photos or simply because you deserve it.</p>
+<div class="package-price">£120 <small>/ visit</small></div>
+<ul class="package-list"><li>Hair refresh & styling</li><li>HydraGlow facial</li><li>Manicure & polish</li><li>Personalised consultation</li><li>Aftercare guidance</li></ul>
+<a class="btn btn-outline book-service" href="appointments.html?package=glow-day">Book Glow Day ↗</a></article>
+<article class="package-card featured"><span class="package-tag">Most loved</span><h3>Bridal Glow</h3><p>Your big-day look, planned and perfected — from skin prep to the final touch on the day.</p>
+<div class="package-price">£350 <small>/ bride</small></div>
+<ul class="package-list"><li>Bridal makeup trial session</li><li>Wedding-day makeup & hair</li><li>Skin ritual preparation</li><li>Nail art & extensions</li><li>Touch-up kit for the day</li></ul>
+<a class="btn book-service" href="appointments.html?package=bridal-glow">Book Bridal Glow ↗</a></article>
+<article class="package-card"><span class="package-tag">Every month</span><h3>Monthly Ritual</h3><p>Keep your glow on schedule with regular care, priority booking and member-only treats.</p>
+<div class="package-price">£180 <small>/ month</small></div>
+<ul class="package-list"><li>Two ritual visits monthly</li><li>Hair spa & head massage</li><li>Skin or nail treatment</li><li>Priority appointment slots</li><li>10% off extra treatments</li></ul>
+<a class="btn btn-outline book-service" href="appointments.html?package=monthly-ritual">Book Monthly Ritual ↗</a></article>
+</div></div></section>
+<section class="section about"><div class="wrap">
+<div class="section-head"><div><span class="eyebrow">Good to know</span><h2>Before you <span class="gold-italic">book.</span></h2></div><p>Everything is confirmed with our team before your visit — no surprises, just glow.</p></div>
+<div class="faq-grid">
+<article class="value-card"><h3>First visit?</h3><p>New here? Single services start from £30, with a friendly consultation to find your perfect treatment.</p></article>
+<article class="value-card"><h3>Can I customise?</h3><p>Of course. Tell Scarlett or our team what you have in mind and we will shape a package around you.</p></article>
+<article class="value-card"><h3>How do I book?</h3><p>Tap Book, share your details, and our team will contact you on WhatsApp to confirm your time.</p></article>
+</div></div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><div><span class="eyebrow">Compare packages</span><h2>Every detail, <span class="gold-italic">side by side.</span></h2></div><p>Choose the package that fits your moment — every one includes consultation, premium products and follow-up from our team.</p></div>
+<div class="compare-wrap"><table class="compare">
+<tr><th>What is included</th><th>Glow Day</th><th>Bridal Glow</th><th>Monthly Ritual</th></tr>
+<tr><td>Personal consultation</td><td>✦ Included</td><td>✦ Included</td><td>✦ Included</td></tr>
+<tr><td>Hair styling</td><td>✦ Refresh & style</td><td>✦ Trial + wedding day</td><td>✦ Hair spa monthly</td></tr>
+<tr><td>Skin treatment</td><td>✦ HydraGlow facial</td><td>✦ Skin prep ritual</td><td>✦ One ritual monthly</td></tr>
+<tr><td>Nails</td><td>✦ Manicure & polish</td><td>✦ Art & extensions</td><td>✦ Nail treatment (optional)</td></tr>
+<tr><td>Makeup</td><td>—</td><td>✦ Trial + wedding day</td><td>—</td></tr>
+<tr><td>Priority booking</td><td>—</td><td>✦ Included</td><td>✦ Included</td></tr>
+<tr><td>Price</td><td><strong>£120 / visit</strong></td><td><strong>£350 / bride</strong></td><td><strong>£180 / month</strong></td></tr>
+</table></div></div></section>
+<section class="section about"><div class="wrap">
+<div class="section-head"><div><span class="eyebrow">Enhance your visit</span><h2>Beautiful <span class="gold-italic">add-ons.</span></h2></div><p>Add a little extra luxury to any package or single service.</p></div>
+<div class="addon-grid">
+<article class="addon-card"><h3>Hair Spa Ritual</h3><p>Deep conditioning, scalp massage and glossy finish.</p><strong>+£40</strong></article>
+<article class="addon-card"><h3>Gloss & Toner</h3><p>Refresh your colour shine between appointments.</p><strong>+£35</strong></article>
+<article class="addon-card"><h3>Nail Art Design</h3><p>Chrome, French tips or custom creative designs.</p><strong>+£20</strong></article>
+<article class="addon-card"><h3>Express Glow Facial</h3><p>A 30-minute radiance boost before any event.</p><strong>+£45</strong></article>
+</div></div></section>
+<section class="section"><div class="wrap detail-grid">
+<div class="detail-copy"><span class="eyebrow">Bridal journey</span><h2>Your bridal glow, <span class="gold-italic">planned perfectly.</span></h2>
+<p>Our Bridal Glow package is a complete journey, not just a day. We plan your skin, hair and makeup timeline together so everything peaks exactly when it should — on your wedding day.</p>
+<ul class="check-list">
+<li><span><strong>4–6 weeks before</strong> — skin ritual plan begins for a radiant base.</span></li>
+<li><span><strong>2 weeks before</strong> — makeup and hair trial, photographed in daylight.</span></li>
+<li><span><strong>Wedding week</strong> — nails, final skin glow and touch-up kit prepared.</span></li>
+<li><span><strong>The big day</strong> — calm, on-time artistry that lasts from vows to last dance.</span></li>
+</ul></div>
+<div class="detail-img"><img src="images/makeup-glow.jpg" alt="Bridal makeup at GlowSalon"></div>
+</div></section><section class="section"><div class="wrap"><div class="quote-band">
+<h2>Your time. Your style. <span class="gold-italic">Your glow.</span></h2>
+<p>Choose your package and let us take care of the rest.</p>
+<a class="btn" href="appointments.html">Book your moment ↗</a>
+</div></div></section>
+</main><footer class="footer"><div class="wrap">
+<div class="footer-cta"><div><h3>Your glow moment <em>awaits.</em></h3><p>Hair, skin, nails &amp; makeup — booked in seconds with Scarlett.</p></div><a class="footer-book" href="appointments.html">Book an appointment ↗</a></div>
+<div class="footer-grid">
+<div class="footer-brand"><a href="index.html" class="brand"><span class="brand-mark"><img src="images/logo-icon.jpg" alt="GlowSalon logo"></span><span>glow<em>salon</em></span></a>
+<p>Luxury hair, skin, nails &amp; makeup. Your moment, beautifully yours.</p>
+<div class="footer-links-row"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">Our approach</a><a href="packages.html">Packages</a><a href="appointments.html">Appointments</a></div>
+<div class="footer-social"><a href="https://instagram.com/glowsalon" target="_blank" rel="noopener noreferrer" aria-label="GlowSalon on Instagram">Instagram</a><a href="https://facebook.com/glowsalon" target="_blank" rel="noopener noreferrer" aria-label="GlowSalon on Facebook">Facebook</a><a href="https://tiktok.com/@glowsalon" target="_blank" rel="noopener noreferrer" aria-label="GlowSalon on TikTok">TikTok</a></div></div>
+<div class="footer-info">
+<div class="footer-contact"><h4>Visit us</h4><p>123 Beauty Lane, Mayfair<br>London W1K, United Kingdom</p><p>Mon – Sat: 9 AM – 8 PM<br>Sunday: 10 AM – 6 PM</p></div>
+<div class="footer-contact"><h4>Contact</h4><p><a href="tel:YOUR_WHATSAPP_NUMBER"><!-- TODO: replace with UK WhatsApp number before client handover --><span data-whatsapp-number="YOUR_WHATSAPP_NUMBER">+92 347 476 4032</span></a><br><a href="mailto:ateshamsaeed@gmail.com">ateshamsaeed@gmail.com</a></p><p>Book with Scarlett,<br>our salon concierge</p></div>
+</div></div>
+<div class="footer-bottom"><span>© <span id="year"></span> GlowSalon. A little luxury, every day.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
+</div></footer>
+<div class="chat-overlay" id="chatOverlay"></div><button class="chat-launch" id="chatLaunch" aria-label="Chat with GlowSalon assistant"><span class="chat-avatar">✳</span><span>Chat with us</span></button><section class="chat-window" id="chatWindow" aria-label="GlowSalon chat assistant"><div class="chat-head"><span class="chat-avatar">✳</span><div><strong>Scarlett · Salon Concierge</strong><small>Here to help you glow ✦</small></div><button class="chat-close" id="chatClose" aria-label="Close chat">×</button></div><div class="chat-messages" id="chatMessages" aria-live="polite"><div class="bubble bot">Hi there! ✨ I’m Scarlett, your GlowSalon concierge. What can I help you with today?</div></div><div class="quick-actions"><button data-msg="Show me your services">Explore services</button><button data-msg="I want to book an appointment">Book an appointment</button><button data-msg="What are your prices?">Pricing</button></div><form class="chat-input-row" id="chatForm"><input id="chatInput" placeholder="Write your message..." aria-label="Chat message" autocomplete="off"><button aria-label="Send message">➤</button></form></section><div class="toast" id="toast" role="status"></div>
+<script>
+const EMAIL='ateshamsaeed@gmail.com', PHONE='YOUR_WHATSAPP_NUMBER';
+const navToggle=document.getElementById('menuToggle'),nav=document.getElementById('navLinks');navToggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(open));navToggle.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');navToggle.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();const toast=document.getElementById('toast');let toastTimer;function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),4500)}
+document.querySelectorAll('.book-service').forEach(a=>{if(a.dataset.service)a.href='appointments.html?service='+encodeURIComponent(a.dataset.service)});const _svc=new URLSearchParams(location.search).get('service');if(_svc&&document.getElementById('service'))document.getElementById('service').value=_svc;
+const chatWindow=document.getElementById('chatWindow');document.getElementById('chatLaunch').addEventListener('click',()=>{chatWindow.classList.toggle('open');document.body.classList.toggle('chat-open',chatWindow.classList.contains('open'));if(chatWindow.classList.contains('open'))document.getElementById('chatInput').focus()});document.getElementById('chatClose').addEventListener('click',()=>{chatWindow.classList.remove('open');document.body.classList.remove('chat-open')});document.getElementById('chatOverlay').addEventListener('click',()=>{chatWindow.classList.remove('open');document.body.classList.remove('chat-open')});document.getElementById('showAssistant')?.addEventListener('click',()=>{chatWindow.classList.add('open');document.body.classList.add('chat-open');document.getElementById('chatInput').focus()});
+const messages=document.getElementById('chatMessages');function addBubble(text,who='bot'){const el=document.createElement('div');el.className='bubble '+who;el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight}function oliviaReply(text){
+  const t=' '+String(text||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ')+' ';
+  const has=(...ws)=>ws.some(w=>t.includes(w));
+  const svc = has('hair','cut','colour','color','blowout','styling') ? ['Hair, refreshed','£45']
+    : has('skin','facial','glow facial','cleanup','clean up') ? ['Skin rituals','£60']
+    : has('nail','manicure','pedicure','polish') ? ['Nail moments','£30']
+    : has('makeup','make up','bridal','wedding','party glam','glam') ? ['Makeup & glow','£55'] : null;
+var compact=t.trim(); var nums=/^[1-9]{2,}$/.test(compact)?compact.split('').map(Number):(t.match(/\b(1[0-2]|[1-9])\b/g)||[]).map(Number);
+  var svcList=[['💇 Hair, refreshed','£45'],['🌸 Skin Rituals','£60'],['💅 Nail Moments','£30'],['💄 Makeup & Glow','£55'],['🎨 Hair Colour & Balayage','£85'],['🌟 Keratin & Smoothening','£120'],['👰 Bridal Makeup','£150'],['🥂 Party & Event Makeup','£65'],['💧 HydraGlow Facial','£75'],['🤲 Manicure & Pedicure','£35'],['🎀 Nail Art & Extensions','£50'],['🧖 Hair Spa & Head Massage','£40']];
+  if(nums.length && !/(price|cost|how much|book|appointment)/.test(t) && nums.every(function(n){return n>=1&&n<=12})){
+    var lines=nums.map(function(n){return n+'. '+svcList[n-1][0]+' — from '+svcList[n-1][1]});
+    return 'Great choices ✨ Here are your services:\n\n'+lines.join('\n')+'\n\nWant me to book '+(nums.length>1?'these':'this')+' for you? Just say “book” 💛';
+  }
+  if(/how are (you|u)|how r u|hwy|hru|kesi ho|kaisi ho/.test(t)) return 'I’m glowing, thank you for asking ✨ How are you feeling today? Want a little pampering, or shall I show you our services? 💛';
+  if(/^(347|47|number|phone)$/.test(t.trim())) return 'You can reach our team on WhatsApp at +92 347 476 4032 💛 Or book right here with me — just say “book” ✨';
+  if(/(hair|nail|bridal|makeup|skin|facial)/.test(t) && (t.match(/hair|nail|bridal|makeup|skin|facial/g)||[]).length>1){
+    var parts=[];
+    if(/hair/.test(t))parts.push('💇 Hair, refreshed — from £45');
+    if(/nail/.test(t))parts.push('💅 Nail Moments — from £30');
+    if(/bridal/.test(t))parts.push('👰 Bridal Makeup — from £150');
+    if(/makeup/.test(t)&&!/bridal/.test(t))parts.push('💄 Makeup & Glow — from £55');
+    if(/skin|facial/.test(t))parts.push('🌸 Skin Rituals — from £60');
+    return 'Of course ✨ Here are the ones you asked about:\n\n'+parts.join('\n')+'\n\nWant me to book one for you? 💛';
+  }
+  if(has('assalam','salam',' hello ',' hi ',' hey ','good morning','good evening','good afternoon'))
+    return 'Hello and welcome to GlowSalon ✨ I’m Scarlett. Would you like to explore our services, check prices, or book an appointment?';
+  if(has('thank','thanks','shukriya','great','perfect','awesome','nice'))
+    return 'You’re most welcome 💛 Is there anything else I can help you with — services, prices or booking?';
+  if(has('bye','goodbye','see you'))
+    return 'Goodbye for now ✨ We’d love to welcome you to GlowSalon soon. Tap “Book an appointment” whenever you’re ready.';
+  if(has('cancel','reschedule','change my appointment','change appointment'))
+    return 'Of course — to cancel or reschedule, please message our team on WhatsApp or email ateshamsaeed@gmail.com with your name and appointment date, and they will help you right away.';
+  if(has('whatsapp','phone','call','contact','human','person','email','talk to'))
+    return 'Of course! You can reach our team on WhatsApp at +92 347 476 4032 or by email at ateshamsaeed@gmail.com.';
+  if(has('hour','timing','open','close','when are you','working days'))
+    return 'We are open Mon – Sat 9 AM – 8 PM and Sunday 10 AM – 6 PM ✨ Want me to book you in?';
+  if(has('where','location','address','direction','map','near'))
+    return 'We are at 123 Beauty Lane, Mayfair, London W1K, United Kingdom ✨ For directions, message us on WhatsApp at +92 347 476 4032.';
+  if(has('offer','discount','deal','package','promo','first visit'))
+    return 'For your first visit, services start from £30, with a friendly consultation, clear pricing before your visit, and follow-up from our salon team. Would you like me to help you choose a treatment?';
+  if(has('pay','payment','card','cash','advance','deposit'))
+    return 'Final pricing is always confirmed before your visit, so there are no surprises. For payment options, our team will confirm the details when they follow up on your appointment request.';
+  if(has('how long','duration','time does','take'))
+    return 'Treatment time depends on the service you choose. Tell me which service you have in mind — hair, skin, nails or makeup — and add it to your appointment request so the team can allow the right amount of time.';
+  if(svc && has('price','cost','how much','charge','rate'))
+    return svc[0]+' start from '+svc[1]+'. Final pricing is confirmed before your visit. Would you like to book '+svc[0].toLowerCase()+'?';
+  if(svc && has('book','appointment','reserve','want','need','love','get'))
+    return 'Lovely choice! 💛 '+svc[0]+' start from '+svc[1]+'. Please fill in the appointment form with your name, phone, preferred date and time, and our team will follow up to confirm.';
+  if(svc)
+    return svc[0]+' start from '+svc[1]+'. You can explore it in the Services section, or tap “Book an appointment” and I’ll guide you to send a request.';
+  if(has('price','cost','how much','pricing','charges','rate'))
+    return '💛 Our Starting Prices 💛\n\n💅 Nails — from £30\n💇 Hair — from £45\n💄 Makeup — from £55\n🌸 Skin Rituals — from £60\n\nFinal pricing is confirmed before your visit. Which service are you interested in?';
+  if(has('book','appointment','reserve','visit','slot'))
+    return 'Lovely! 💛 To book, please use the appointment form: add your name, phone number, chosen service, and preferred date and time. Our team will follow up to confirm availability.';
+  if(has('service','treatment','offer','menu','what do you do','options'))
+    return '✨ Our Services ✨\n\n1. 💇 Hair, refreshed — from £45\n2. 🌸 Skin Rituals — from £60\n3. 💅 Nail Moments — from £30\n4. 💄 Makeup & Glow — from £55\n5. 🎨 Hair Colour & Balayage — from £85\n6. 🌟 Keratin & Smoothening — from £120\n7. 👰 Bridal Makeup — from £150\n8. 🥂 Party Makeup — from £65\n9. 💧 HydraGlow Facial — from £75\n10. 🤲 Manicure & Pedicure — from £35\n11. 🎀 Nail Art & Extensions — from £50\n12. 🧖 Hair Spa — from £40\n\nType the numbers you like, for example 598 💛';
+  if(has('who are you','your name','olivia'))
+    return 'I’m Scarlett, your GlowSalon concierge ✨ I can help you explore services, check starting prices, or send an appointment request.';
+  if(has('yes','ok','okay','sure','please'))
+    return 'Wonderful! Tell me which service you’d like — hair, skin, nails or makeup — and I’ll guide you to book it.';
+  if(has('no ','not now','later'))
+    return 'No problem at all ✨ I’m here whenever you need me. You can ask about services, prices or booking anytime.';
+
+  return 'I’d love to help with that ✨ I can guide you on our services (hair, skin, nails and makeup), starting prices, booking an appointment, or contacting our team. What would you like to know?';
+}
+function reply(text){addBubble(oliviaReply(text))}
+
+let booking=null;
+function botSay(t){setTimeout(()=>addBubble(t),250)}
+function startBooking(service){
+  booking={step:'name',name:'',phone:'',service:service||'',date:'',time:''};
+  botSay('Lovely! 💛 I’ll take your booking details right here. First, what is your full name?');
+}
+function serviceFromText(t){
+  t=t.toLowerCase();
+  if(/hair|cut|colour|color|styling|^1$/.test(t))return 'Hair, refreshed';
+  if(/skin|facial|cleanup|^2$/.test(t))return 'Skin rituals';
+  if(/nail|manicure|pedicure|polish|^3$/.test(t))return 'Nail moments';
+  if(/makeup|make up|bridal|wedding|glam|^4$/.test(t))return 'Makeup & glow';
+  return '';
+}
+async function finishBooking(){
+  const b=booking; booking=null;
+  botSay('Thank you, '+b.name+'! ✨ Sending your booking to our team now…');
+  try{
+    const r=await fetch('/api/booking-whatsapp',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
+    const out=await r.json(); if(!out.ok)throw new Error('send failed');
+    botSay('Done! ✅ Your booking has been sent directly to our team on WhatsApp:\n• Name: '+b.name+'\n• Phone: '+b.phone+'\n• Service: '+b.service+'\n• Date: '+b.date+'\n• Time: '+b.time+'\nOur team will contact you to confirm. 💛');
+  }catch(e){
+    const waMsg=encodeURIComponent('Hello GlowSalon, I want to book an appointment.\nName: '+b.name+'\nPhone: '+b.phone+'\nService: '+b.service+'\nDate: '+b.date+'\nTime: '+b.time);
+    botSay('Your booking is ready. Please tap this WhatsApp link and press Send to confirm: https://wa.me/'+PHONE+'?text='+waMsg);
+  }
+}
+function handleBooking(text){
+  const t=text.trim();
+  if(!booking){
+    if(/book|appointment|reserve/i.test(t)){startBooking(serviceFromText(t));return true}
+    return false;
+  }
+  if(/^(cancel|stop|exit|quit)$/i.test(t)){booking=null;botSay('No problem, I’ve cancelled the booking. I’m here if you need anything else ✨');return true}
+  if(booking.step==='name'){
+    if(t.length<2){botSay('Please tell me your full name.');return true}
+    booking.name=t; booking.step='phone';
+    botSay('Nice to meet you, '+t+'! What is your phone / WhatsApp number?'); return true;
+  }
+  if(booking.step==='phone'){
+    if(t.replace(/\D/g,'').length<7){botSay('That number looks incomplete. Please enter your full phone / WhatsApp number.');return true}
+    booking.phone=t;
+    if(booking.service){booking.step='date';botSay('Perfect. You chose '+booking.service+'. Which date would you like? (for example: 25 December, or tomorrow)')}
+    else{booking.step='service';botSay('Perfect. Which service would you like?\n1. Hair, refreshed — from £45\n2. Skin rituals — from £60\n3. Nail moments — from £30\n4. Makeup & glow — from £55\nReply with the number or name.')}
+    return true;
+  }
+  if(booking.step==='service'){
+    const s=serviceFromText(t);
+    if(!s){botSay('Please choose 1, 2, 3 or 4 — hair, skin, nails or makeup.');return true}
+    booking.service=s; booking.step='date';
+    botSay('Lovely, '+s+' it is. Which date would you like? (for example: 25 December, or tomorrow)'); return true;
+  }
+  if(booking.step==='date'){
+    booking.date=t; booking.step='time';
+    botSay('Great. What time suits you best? (for example: 2 PM, or evening)'); return true;
+  }
+  if(booking.step==='time'){
+    booking.time=t; booking.step='confirm';
+    botSay('Please confirm your booking:\n• Name: '+booking.name+'\n• Phone: '+booking.phone+'\n• Service: '+booking.service+'\n• Date: '+booking.date+'\n• Time: '+booking.time+'\nReply YES to confirm, or NO to cancel.'); return true;
+  }
+  if(booking.step==='confirm'){
+    if(/^(yes|y|confirm|ok|okay|sure)$/i.test(t)){finishBooking();return true}
+    if(/^(no|n|cancel)$/i.test(t)){booking=null;botSay('No problem, booking cancelled. Tell me anytime if you’d like to book again ✨');return true}
+    botSay('Please reply YES to confirm your booking, or NO to cancel.'); return true;
+  }
+  return false;
+}
+
+async function sendChat(text){if(!text.trim())return;addBubble(text,'user');if(handleBooking(text))return;try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text})});const d=await r.json();addBubble(d.reply||'Thanks for reaching out! Please use the appointment form.')}catch(e){setTimeout(()=>reply(text),250)}}document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chatInput');sendChat(input.value);input.value=''});document.querySelectorAll('.quick-actions button').forEach(b=>b.addEventListener('click',()=>sendChat(b.dataset.msg)));
+document.getElementById('bookingForm')?.addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget;const data=Object.fromEntries(new FormData(form).entries());const subject=encodeURIComponent('GlowSalon appointment request — '+data.name);const body=encodeURIComponent('New appointment request\n\nName: '+data.name+'\nPhone: '+data.phone+'\nEmail: '+(data.email||'Not provided')+'\nService: '+data.service+'\nPreferred date: '+(data.date||'Flexible')+'\nPreferred time: '+(data.time||'Flexible')+'\nMessage: '+(data.message||'None')+'\n\nSent from GlowSalon website demo.');const wa=encodeURIComponent('Hi GlowSalon! I would like to request an appointment.\nName: '+data.name+'\nPhone: '+data.phone+'\nEmail: '+(data.email||'Not provided')+'\nService: '+data.service+'\nPreferred date: '+(data.date||'Flexible')+'\nPreferred time: '+(data.time||'Flexible')+'\nNotes: '+(data.message||'None'));showToast('Choose WhatsApp to send your request, or open an email draft.');let saved=false;try{const r=await fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const out=await r.json();saved=!!out.ok;if(saved)showToast('Request saved securely on this demo server. Choose WhatsApp or email to notify the team.')}catch(err){}const choice=confirm((saved?'Your request was saved. ':'This demo is running without the server, so the request is not saved. ')+'Press OK to open WhatsApp, or Cancel to open an email draft.');if(choice){window.open('https://wa.me/'+PHONE+'?text='+wa,'_blank','noopener,noreferrer')}else{window.location.href='mailto:'+EMAIL+'?subject='+subject+'&body='+body} });
+</script><nav class="bottom-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">Our approach</a><a href="packages.html">Packages</a><a href="appointments.html">Appointments</a></nav>
+<script>
+// swipe right from left edge = back, no button or icon needed
+(function(){var sx=0,sy=0;addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx,dy=Math.abs(e.changedTouches[0].clientY-sy);
+if(sx<32&&dx>80&&dy<60){if(history.length>1)history.back();else location.href='index.html';}},{passive:true});
+// mark active bottom link
+var page=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.bottom-nav a').forEach(function(a){if(a.getAttribute('href')===page)a.classList.add('active')});
+})();
+</script></body></html>
